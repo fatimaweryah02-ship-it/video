@@ -1,0 +1,7 @@
+project-folder/
+│
+├── index.html
+├── audio/
+│   └── sample-audio.mp3
+└── video/
+    └── sample-video.mp4
